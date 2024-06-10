@@ -19,6 +19,9 @@ Item weights are set up just like Item Prices are and can be modified in the Ite
 
 In order for weight changes to take effect you must press the Update Weights button at the top of the GUI window. If you want those changes to persist after logging out or reloading the addon, you must also press the Save Settings button.
 
+### Dig Ready Sounds
+The sounds can be changed or tested in the settings editor brought up with /hxiclam. Custom sounds can be put into \<AshitaInstall>/addons/hxiclam/tones. If you add new files into the tones directory you need to reload the addon or use /hxiclam reload to reload its settings from disk. I am unsure what file types are supported, but I assume only .wav files work like with the Windower option.
+
 # Windower
 ## Open HXIClam Settings
 In order to open the HXIClam settings you have to load the addon at least once to create the default file. The default settings file will exist in \<WindowerInstall>/addons/hxiclam/data/settings.xml. You can open this file with your preferred text editor.
@@ -41,3 +44,6 @@ In order for price changes to take effect you must reload the addon (//lua reloa
 Item weights are set up just like Item Prices are and can be modified in the item_weight_index. The list should by default come with all the possible items that you can dig up from clamming, but if something is missing it can be added manually. Each item must match the exact text that is shown in the chat log when you dig up the item and must be in all lowercase. The name of the item and the weight are separated by a : which makes the format \<item name in lowercase>:\<weight of item>.
 
 In order for weight changes to take effect you must reload the addon (//lua reload hxiclam) or settings (//hxiclam reload).
+
+### Dig Ready Sounds
+The filename for the sound needs to be set in \<WindowerInstall>/addons/hxiclam/data/settings.xml by changing the <tone> tag to something other than clam.wav which is the default. The new file needs to exist in \<WindowerInstall>/addons/hxiclam/tones and only .wav files are supported. There are a few default tones provided that you can swap to.
