@@ -21,6 +21,9 @@
 4. Inside the extracted folder you can copy/cut the folder named hxiclam.
 5. Paste the hxiclam folder into your \<WindowerInstall>/addons/ folder.
 > * Inside the folder should be the files such as constants.lua, hxiclam.lua, and README.md
-## How to Load the Addon
-It seems as though Windower no longer has a way to auto-load addons that are not in the Windower launcher.
-1. In order to load the addon once logged in type: //lua load hxiclam
+## How to Auto Load the Addon
+1. Navigate in a file browser to \<WindowerInstall>/scripts/ folder.
+2. Open init.txt with a text editor.
+3. Type `lua load hxiclam` onto a blank line in the file.
+## How to load the Addon
+1. In order to load the addon, if not auto-loaded, type `//lua load hxiclam`
